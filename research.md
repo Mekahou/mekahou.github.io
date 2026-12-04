@@ -8,15 +8,6 @@ subtitle:
 <hr style="border: 2px solid #404040;">
 
 <details>
-<summary><strong>"Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium"</strong></summary>
-<p>With: <a target="_blank" href="https://lmaliar.ws.gc.cuny.edu/">Lilia Maliar</a></p>
-<p><a target="_blank" href="https://mekahou.github.io/docs/Papers/paper_hyperbolic_v1.pdf">Download</a></p>
-<p>We solve models with present-biased agents using deep neural networks. The current self plays a game against its future selves, and its equilibrium condition contains the derivative of the policy. We minimize the residual of this condition and, as the current self does, hold the future self's behavior fixed in the gradient. This best-response gradient recovers the closed-form solution where one exists. The standard full gradient often converges to wrong policies with equally small residuals. Polynomials and splines trained the same way oscillate, while neural networks do not. The same results hold in another dynamic game, the great fish war.</p>
-</details>
-
----
-
-<details>
 <summary><strong>"Spooky Boundaries at a Distance: Inductive Bias, Dynamic Models, and Behavioral Macro"</strong><br><small>Accept subject to Major Revisions, <strong>Journal of Monetary Economics</strong></small></summary>
 <p>With: <a target="_blank" href="https://www.sas.upenn.edu/~jesusfv/">Jesús Fernández-Villaverde</a>, <a target="_blank" href="https://sebastian-gomezcardona.com/">Sebastián Gómez-Cardona</a>, <a target="_blank" href="https://www.jesseperla.com/">Jesse Perla</a>, <a target="_blank" href="https://janrosa.org/">Jan Rosa</a></p>
 <p><a target="_blank" href="https://mekahou.github.io/docs/Papers/SpookyBoundary.pdf">Download</a> &nbsp;|&nbsp; Slides (<a target="_blank" href="https://mekahou.github.io/docs/Slides/spooky_short.pdf">short</a>, <a target="_blank" href="https://mekahou.github.io/docs/Slides/spooky_long.pdf">long</a>) &nbsp;|&nbsp; <a target="_blank" href="https://github.com/Mekahou">Code</a> &nbsp;|&nbsp; <a target="_blank" href="https://cepr.org/voxeu/columns/spooky-boundaries-distance-inductive-bias-dynamic-models-and-behavioural-macro">VoxEU-CEPR Column</a></p>
@@ -39,6 +30,15 @@ subtitle:
 <p>With: <a target="_blank" href="https://www.sas.upenn.edu/~jesusfv/">Jesús Fernández-Villaverde</a>, <a target="_blank" href="https://www.jesseperla.com/">Jesse Perla</a>, <a target="_blank" href="https://arnavsood.com/">Arnav Sood</a></p>
 <p><a target="_blank" href="https://mekahou.github.io/docs/Papers/symmetry_dynamic_programming.pdf">Download</a> &nbsp;|&nbsp; <a target="_blank" href="https://mekahou.github.io/docs/Slides/symmetry_dynamic_programming_presentation.pdf">Slides</a> &nbsp;|&nbsp; <a target="_blank" href="https://github.com/Mekahou">Code</a></p>
 <p>We propose a new method for solving high-dimensional dynamic programming problems and recursive competitive equilibria with a large (but finite) number of heterogeneous agents using deep learning. We avoid the curse of dimensionality thanks to three complementary techniques: (1) exploiting symmetry in the approximate law of motion and the value function; (2) constructing a concentration of measure to calculate high-dimensional expectations using a single Monte Carlo draw from the distribution of idiosyncratic shocks; and (3) designing and training deep learning architectures that exploit symmetry and concentration of measure. As an application, we find a global solution of a multi-firm version of the classic Lucas and Prescott (1971) model of investment under uncertainty. First, we compare the solution against a linear-quadratic Gaussian version for validation and benchmarking. Next, we solve the nonlinear version where no accurate or closed-form solution exists. Finally, we describe how our approach applies to a large class of models in economics.</p>
+</details>
+
+---
+
+<details>
+<summary><strong>"Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium"</strong></summary>
+<p>With: <a target="_blank" href="https://lmaliar.ws.gc.cuny.edu/">Lilia Maliar</a></p>
+<p><a target="_blank" href="https://mekahou.github.io/docs/Papers/paper_hyperbolic_v1.pdf">Download</a></p>
+<p>We solve models with present-biased agents using deep neural networks. The current self plays a game against its future selves, and its equilibrium condition contains the derivative of the policy. We minimize the residual of this condition and, as the current self does, hold the future self's behavior fixed in the gradient. This best-response gradient recovers the closed-form solution where one exists. The standard full gradient often converges to wrong policies with equally small residuals. Polynomials and splines trained the same way oscillate, while neural networks do not. The same results hold in another dynamic game, the great fish war.</p>
 </details>
 
 ---
