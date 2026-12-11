@@ -37,7 +37,7 @@ subtitle:
 <details>
 <summary><strong>"Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium"</strong></summary>
 <p>With: <a target="_blank" href="https://lmaliar.ws.gc.cuny.edu/">Lilia Maliar</a></p>
-<p><a target="_blank" href="https://mekahou.github.io/docs/Papers/paper_hyperbolic_v1.pdf">Download</a></p>
+<p><a target="_blank" href="https://arxiv.org/pdf/2612.15847">Download</a></p>
 <p>We solve models with present-biased agents using deep neural networks. The current self plays a game against its future selves, and its equilibrium condition contains the derivative of the policy. We minimize the residual of this condition and, as the current self does, hold the future self's behavior fixed in the gradient. This best-response gradient recovers the closed-form solution where one exists. The standard full gradient often converges to wrong policies with equally small residuals. Polynomials and splines trained the same way oscillate, while neural networks do not. The same results hold in another dynamic game, the great fish war.</p>
 </details>
 
